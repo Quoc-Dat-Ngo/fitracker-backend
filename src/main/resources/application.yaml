@@ -1,0 +1,26 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: fitracker-backend
+
+  datasource:
+    url: jdbc:postgresql://ep-crimson-union-ahr7xc2h-pooler.c-3.us-east-1.aws.neon.tech/fitracker_db
+    # ?user=&password=&sslmode=require&channelBinding=require
+    username: neondb_owner
+    password: npg_kX0e3OElKxZB
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  hikari:
+    data-source-properties:
+      sslmode: require
+
+  security:
+    user:
+      name: kevin
+      password: dat060503
